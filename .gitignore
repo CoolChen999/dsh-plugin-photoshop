@@ -1,0 +1,10 @@
+node_modules/
+*.zip
+*.log
+*.out.txt
+*.err.txt
+engine/_test/
+engine/bin/
+tests/_tmp/
+.DS_Store
+Thumbs.db

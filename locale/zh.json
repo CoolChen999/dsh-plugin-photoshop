@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Photoshop 绘画控制",
+    "description": "操控桌面 Photoshop：运行脚本、打开/缩放/保存文档，并读取笔触文件在画布上逐笔重绘复现。"
+  }
+}

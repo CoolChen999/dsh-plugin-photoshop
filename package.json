@@ -1,0 +1,61 @@
+{
+  "name": "dsh-plugin-photoshop",
+  "version": "0.3.0",
+  "description": "Control desktop Adobe Photoshop from DSH (ExtendScript, open/zoom/save) and replay saved brush-stroke plans by physically dragging brushes in Photoshop, including smooth variable-width strokes.",
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": "CoolChen999",
+  "homepage": "https://github.com/CoolChen999/dsh-plugin-photoshop#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CoolChen999/dsh-plugin-photoshop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CoolChen999/dsh-plugin-photoshop/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "photoshop",
+    "painting",
+    "brushes",
+    "variable-width",
+    "extendscript"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "scripts": {
+    "build:engine": "powershell -NoProfile -ExecutionPolicy Bypass -File ./engine/build.ps1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "icon.svg",
+    "locale",
+    "scripts",
+    "engine",
+    "examples",
+    "docs",
+    "LICENSE",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "os": [
+    "win32"
+  ]
+}
